@@ -1,0 +1,101 @@
+/* 1.80 | Hangar and battle console */
+body.languageScreen{background:linear-gradient(#003c635c,#061930dc),url(art-worlds-archipelago.webp) center/cover}
+.languageScreen .languageCard{position:relative;isolation:isolate;overflow:hidden;width:min(100%,540px);height:min(100dvh,900px);min-height:470px;padding:0 5% max(9px,env(safe-area-inset-bottom));border:0;border-radius:0;background:#052c40;box-shadow:0 0 52px #051d3a99}
+.languageScreen .languageCard::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(transparent 59%,#03294433 65%,#04263aec 82%,#031b30 100%),url(art-welcome.webp) center top/cover}
+.languageScreen .languageCard h1{margin:0;position:absolute;top:4%;left:11%;width:78%;line-height:0}
+#crest{width:100%;height:auto;max-height:24dvh;object-fit:contain;filter:drop-shadow(0 5px 3px #10334655)}
+.languageCard .steps{display:none}
+.languageCard .languageChoices{display:grid;grid-template-columns:1fr 1fr;margin:0 auto 8px;width:min(100%,382px);gap:11px}
+.languageScreen .languageChoices a,.languageCard button{transition:transform .12s}
+.languageScreen .languageChoices a{height:clamp(46px,7dvh,60px);border:2px solid #8ce8ff;border-radius:16px;background:linear-gradient(#218cc0,#105482);box-shadow:0 4px #082748,inset 0 2px #ffffff42,inset 0 -4px #00204336;font-weight:900;text-shadow:0 2px #05304d}
+.languageScreen .languageChoices a:first-child,#dlg.wizard .modalAction,main .controls .triggerGroup #fire:enabled{color:#432408;border:2px solid #fff2a1;background:linear-gradient(#ffed92,#ffca41 48%,#ffb526 49%,#ff9518);box-shadow:inset 0 2px #fff9ce,inset 0 -4px #df6b14,0 3px #633312;text-shadow:0 1px #fff5aa}
+.languageScreen .languageChoices a:active,button:enabled:active{transform:translateY(2px)}
+.languageScreen .languageCard button{margin:0 auto!important;min-height:40px!important;background:#112f46!important}
+@media(min-width:550px) and (min-height:901px){.languageScreen .languageCard{border-radius:30px}}
+@media(orientation:landscape) and (max-height:600px){
+ .languageScreen .languageCard{height:100dvh;min-height:300px;width:min(100%,1040px);padding:0 5% 0 55%;justify-content:center}
+ .languageScreen .languageCard::before{background:linear-gradient(90deg,transparent 34%,#04263a 56%),url(art-welcome.webp) left 53%/57% auto no-repeat}
+ .languageScreen .languageCard h1{position:static;width:100%;margin:0 auto 3vh}
+ #crest{max-height:31dvh}
+ .languageScreen .languageChoices a{font-size:17px}
+}
+body:not(.languageScreen){background:radial-gradient(ellipse at 50% 0,#154969,#061929 72%);color:#f1fbff}
+body header{background:linear-gradient(#153952,#09253a);border-bottom-color:#35627e}
+main .battleNav .navTile,.header-inner .top-buttons button{background:linear-gradient(#204965,#133249);border-color:#487491;box-shadow:inset 0 1px #ffffff18}
+main .arena{border-color:#518ba9;box-shadow:0 6px 18px #0004}
+.arena .battleStatus .hud,.arena .battleStatus .round{background:linear-gradient(145deg,#132f4af7,#061c31ed);box-shadow:0 2px 4px #05142645,inset 0 1px #ffffff12;border-radius:10px}
+.arena .battleStatus .hud.left{border-color:#65dfff;background:linear-gradient(120deg,#104974f5,#071c31ee)}
+.arena .battleStatus .hud.right{border-color:#ffab99;background:linear-gradient(240deg,#633441f5,#181e32f2)}
+.arena .battleStatus .round{border-color:#ffd886;color:#ffe7a1}
+.arena .battleStatus .tankReadout .hpLine{border-radius:8px;overflow:hidden;box-shadow:0 0 0 1px #020e20;background:#001124}
+.hpLine>*,.arena .battleStatus .tankReadout .hpLine>*{border-radius:8px;box-shadow:inset 0 2px #ffffff48}
+.arena .conditions #wind{background:#092640ed;border:1px solid #bbebff88;border-radius:20px;box-shadow:0 2px 6px #05243a40}
+main .fieldTools,main .loadout,main .controls{background:linear-gradient(160deg,#153951,#0a2237);border-color:#305674}
+main .equipGroup #weapons button,main .equipGroup .itemRail button:enabled{background:linear-gradient(#214f70,#0d2941);border-color:#538ba4;box-shadow:inset 0 1px #ffffff29}
+main .equipGroup #weapons button[aria-pressed=true],main .equipGroup .itemRail button[data-state=armed]:enabled{background:linear-gradient(#12636c,#093944);border-color:#67ffdc;box-shadow:inset 0 0 0 1px #8bffe3,0 0 8px #16f2dd40}
+main .moves button:enabled,main #follow:enabled{color:#042441;background:linear-gradient(#a1f7ff,#53d8ed 50%,#30c2da 51%,#19a4c5);box-shadow:inset 0 2px #d5ffff,inset 0 -3px #117995;border:1px solid #94f6ff}
+main .controls #passTurn:enabled{background:#1a405a;border-color:#59829c;color:#e1f4ff}
+main .controls .triggerGroup #fire:enabled{border-radius:11px;box-shadow:inset 0 2px #fffbd8,inset 0 -4px #df6b14}
+main .adjust input[type=range]::-webkit-slider-thumb{border-radius:50%;box-shadow:0 1px 3px #00172b99}
+#dlg.wizard{background:linear-gradient(150deg,#194e70,#0a263f 64%);border:1px solid #8bdfff;box-shadow:0 16px 60px #04162fc9,inset 0 2px #ffffff20}
+#dlg.wizard .pilotRoster button,#dlg.wizard #modeChoices button,#dlg.wizard .mapGrid button{background:linear-gradient(#214b6c,#102f4b);border:1px solid #497992;border-radius:12px;box-shadow:inset 0 2px #ffffff10}
+#dlg.wizard .pilotRoster img,#dlg.wizard .pilotHeading img{filter:drop-shadow(0 3px 2px #05152c80)}
+#dlg.wizard .pilotRoster button[aria-pressed=true],#dlg.wizard #modeChoices button[aria-pressed=true],#dlg.wizard .mapGrid button[aria-pressed=true]{background:linear-gradient(#126565,#093747);border-color:#72ffdf;box-shadow:inset 0 0 0 1px #72ffdf}
+#dlg.wizard .mapGrid img{border-radius:8px}
+@media(prefers-reduced-motion:no-preference){
+ #dlg.wizard[open]{animation:popIn .17s ease-out}
+ @keyframes popIn{from{opacity:.5;transform:translateY(6px)}}
+}
+.languageScreen .languageCard{max-width:100%;padding-inline:min(5vw,28px)}
+@media(orientation:landscape) and (max-height:600px){
+ .languageScreen .languageCard{padding-inline:54% 4%;width:100%;max-width:100%}
+}
+@media(orientation:portrait) and (max-aspect-ratio:3/5){
+ .languageScreen .languageCard::before{background:linear-gradient(transparent 58%,#03294433 65%,#04263a 85%),url(art-welcome.webp) center 12%/auto 88% no-repeat,linear-gradient(#0088e9,#04263a)}
+}
+
+/* 1.90: single-line readouts, separate barrel and track controls. */
+main .controls .adjust{--accent:#c0ff80;min-width:0;container-type:inline-size}
+main .controls .adjust:nth-child(2){--accent:#ffda62}
+main .controls .adjust:is(:first-child,:nth-child(2)) .ctrl-title{
+ display:flex;flex-flow:row nowrap;align-items:center;justify-content:center;gap:4px;
+ white-space:nowrap;padding:0;margin:0;min-height:0;height:32px;line-height:1
+}
+main .controls .adjust:first-child .ctrl-title{justify-content:space-between}
+main .controls .adjust .facePair{order:-1;gap:2px;color:white;font:bold 12px system-ui}
+main .controls .adjust .facePair button{width:30px;height:29px;font-size:15px;padding:0;min-width:0}
+main .controls .adjust:first-child .ctrl-title label span,main .controls .adjust .ticks{display:none}
+main .controls .adjust .ctrl-title label[for]{font:750 13px/1.1 system-ui;letter-spacing:-.4px;white-space:nowrap;gap:3px;margin:0}
+main .controls .adjust .ctrl-title .aimEntry{display:flex;flex:none;width:auto;margin:0;gap:0;align-items:center;color:var(--accent);font:bold 16px/1 system-ui}
+main .controls .adjust .ctrl-title .aimEntry input[type=number]{font:bold 18px/1 system-ui;width:2.05em;height:26px;color:var(--accent);padding:0;margin:0;text-align:center}
+main .controls .adjust:first-child .aimEntry input[type=number]{width:1.45em}
+main .controls .stepRow{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:6px;margin-top:2px}
+main .controls .adjust .stepRow input[type=range]{width:100%;min-width:0;margin:0;padding:0;height:30px;touch-action:none}
+main .controls .stepRow button{box-sizing:border-box;display:grid;place-items:center;width:36px;height:33px;min-width:0;padding:0;border:2px solid var(--accent);border-radius:9px;background:linear-gradient(#16455a,#082538);box-shadow:inset 0 1px #ffffff25,0 2px #041928;color:white;font:800 23px/1 system-ui;touch-action:manipulation;user-select:none}
+main .controls .stepRow button:enabled:active{background:var(--accent);color:#082538;transform:translateY(1px)}
+main .controls .stepRow button:disabled{opacity:.48}
+@container (max-width:205px){
+ main .controls .adjust:first-child .ctrl-title{gap:1px}
+ main .controls .adjust .facePair{font-size:11px;letter-spacing:-.6px}
+ main .controls .adjust .facePair button{width:26px;height:27px;font-size:13px}
+ main .controls .adjust:first-child .ctrl-title label[for]{font-size:11px;letter-spacing:-.6px}
+ main .controls .adjust:first-child .aimEntry input[type=number]{font-size:16px;width:1.32em}
+ main .controls .stepRow{gap:4px}
+ main .controls .stepRow button{width:32px;height:31px}
+}
+@container (max-width:160px){
+ main .controls .adjust .facePair button{width:23px}
+ main .controls .adjust .facePair,main .controls .adjust:first-child .ctrl-title label[for]{font-size:10px}
+ main .controls .adjust .stepRow button{width:28px}
+ main .controls .adjust .ctrl-title label[for] svg{display:none}
+}
+@container (max-width:143px){main .controls .facePair .barrelName{display:none}}
+@media(orientation:portrait) and (max-width:640px){
+ main .controls{grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:4px 9px;padding-block:4px}
+ main .controls .triggerGroup{grid-template-columns:1.4fr .85fr 1.46fr}
+}
+@media(orientation:landscape) and (max-height:600px){
+ main .controls .adjust:is(:first-child,:nth-child(2)) .ctrl-title{height:27px}
+ main .controls .adjust .facePair button{height:26px}
+ main .controls .adjust .stepRow button,main .controls .adjust .stepRow input[type=range]{height:27px}
+}

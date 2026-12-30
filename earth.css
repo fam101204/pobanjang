@@ -1,0 +1,31 @@
+#dlg.wizard .ecoEntry,.eco .ecoRow{display:flex;align-items:center;text-align:left;gap:9px;width:100%;padding:6px 11px;border-radius:14px;background:linear-gradient(115deg,#10536a,#102b49);border:1px solid #438193;margin:6px 0;color:white;font:bold 15px/1.25 system-ui}
+#dlg.wizard .ecoEntry{border-color:#54dabb;background:linear-gradient(105deg,#146b63,#0c4254);margin:0 0 10px}
+.ecoEntry canvas{width:40px;height:40px}
+.ecoEntry b,.ecoRow b{margin-left:auto;color:#ffe078;font-size:14px}
+.ecoHero{display:flex;align-items:center;gap:12px;justify-content:center;background:linear-gradient(95deg,#0619327a,#071c34e8),url(art-worlds-archipelago.webp) center/cover;border-radius:16px;padding:6px}
+.ecoHero canvas{width:clamp(78px,13vh,116px)}.ecoHero strong{font-size:21px;color:#fff9d7}
+.ecoHero progress{display:block;accent-color:#6dffbd;width:100%;height:14px}
+.eco small{display:block;font:600 13px/1.45 system-ui;color:#bcf1ff}
+.eco nav,.ecoShop,.ecoMedals,.ecoRoster{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;margin:8px 0}
+.eco nav button,.ecoShop button,.ecoRoster button{border-radius:10px;background:#123b5a;border:1px solid #44728a;color:white;padding:8px 2px;font:bold 14px/1.35 system-ui;overflow-wrap:anywhere;min-height:42px}
+.eco button:disabled{opacity:.57;filter:grayscale(.65)}
+.eco p,.eco h3{font:600 14px/1.45 system-ui;margin:10px 0;color:#d6efff}
+.eco .ecoRow canvas,.ecoRow img{width:52px;max-height:46px;object-fit:contain}
+.ecoShop i{display:block;margin:0 auto 5px;width:24px;height:18px;border-radius:5px;border:2px solid #fff8}
+.ecoRoster,.ecoMedals{grid-template-columns:repeat(5,minmax(0,1fr));text-align:center;font-size:13px}
+.ecoRoster img,.ecoMedals img{display:block;margin:auto;width:90%;height:42px;object-fit:contain}
+.ecoToast{position:fixed;z-index:999;top:24%;left:50%;transform:translateX(-50%);padding:10px 18px;border:2px solid #ffcf62;background:#071c34f5;color:#ffdf88;border-radius:24px;font:bold 18px system-ui;pointer-events:none;white-space:nowrap}
+@media(max-width:390px){.ecoRoster,.ecoMedals{grid-template-columns:repeat(4,minmax(0,1fr))}.eco nav button{font-size:13px}}
+
+.languageScreen .earthHome{display:flex;align-items:center;justify-content:center;gap:6px;font:bold 15px system-ui;color:#fffece;text-decoration:none;background:#062c40ed;align-self:center;border-radius:30px;border:1px solid #86e7e0;padding:1px 16px 1px 5px;margin:0 auto 12px}
+.earthHome canvas{width:39px;height:39px}
+@media(max-height:665px){.languageScreen .earthHome{position:absolute;left:8px;bottom:30%;padding:2px 6px;font-size:13px}.earthHome canvas{width:30px;height:30px}}
+@media(orientation:landscape) and (max-height:600px){.languageScreen .earthHome{left:4%;bottom:4%}}
+
+#dlg.wizard .pilotHeading canvas{width:min(41%,155px);height:auto}
+.rigShelf{font:700 15px system-ui;color:#fff4bc;text-align:center;padding:10px 0 2px}
+.rigShelf>div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;margin-top:8px}
+.rigShelf figure{margin:0;background:linear-gradient(#102742,#173855);border:1px solid #396080;border-radius:11px;padding:4px 0 7px}
+.rigShelf .wearing{border-color:#70ffde;box-shadow:inset 0 0 12px #5cf8d62b;color:#82ffda}
+.rigShelf canvas{display:block;width:100%;height:auto}
+.rigShelf figcaption{font-size:clamp(12px,3vw,15px)}
