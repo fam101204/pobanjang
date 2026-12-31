@@ -1,11 +1,10 @@
 'use strict';
-// The app keeps its offline arena isolated. Internet rooms open on the same
-// hosted origin that serves the relay, in the phone's browser.
-const hostedGame='https://cloud-crater-duel.jj101204.chatgpt.site/play.html';
+// Keep the lobby and match on GitHub Pages. Only room data goes to the relay.
+const roomBase='https://cloud-crater-duel.jj101204.chatgpt.site/api/rooms/';
 async function roomRequest(op,body,timeout=8000){
  const abort=new AbortController(),timer=setTimeout(()=>abort.abort(),timeout);
  try{
-   const r=await fetch('/api/rooms/'+op,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body),signal:abort.signal,cache:'no-store'});
+   const r=await fetch(roomBase+op,{method:'POST',credentials:'omit',referrerPolicy:'no-referrer',headers:{'Content-Type':'text/plain;charset=UTF-8'},body:JSON.stringify(body),signal:abort.signal});
    if(!r.ok){
      const error=new Error(uiText(r.status===409?'방이 없거나 이미 두 명이 참가했습니다.':'방 서버에 연결할 수 없습니다.'));
      error.status=r.status;

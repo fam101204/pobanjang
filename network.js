@@ -44,11 +44,6 @@ function localPlayers(count=2){
 // from the grid or switching to Join must never clear a partially typed code.
 function onlineChoices(){
  const t=bilingual, title=t('네트워크게임','Multiplayer'), online=t('인터넷 2~8인','Online · 2–8 players');
- if(location.origin!==new URL(hostedGame).origin){
-   // GitHub Pages has no room relay. Open the hosted lobby.
-   dialog(title,'<a class="netOpenWeb" href="'+hostedGame+'?lang='+gameLanguage+'&amp;online=1">'+netIcon('world')+online+'</a>');
-   option(uiText('한 기기로 번갈아'),()=>localPlayers());option(t('이전','Back'),playerMenu);return;
- }
  const pickerTitle=t('캐릭터 선택','Choose pilot');
  const personal=t('자동 이름','Auto name');
  const rememberKey='pbOnlinePilot';

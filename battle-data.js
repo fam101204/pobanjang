@@ -1,7 +1,7 @@
 'use strict';
 const WORLD_HEIGHT=310,DEFAULT_HP=200,TURN_FUEL=90;
 const mapSizes=[{name:uiText('소형'),width:960},{name:uiText('중형'),width:1600},{name:uiText('대형'),width:2240}];
-let sizeIndex=1,worldWidth=mapSizes[sizeIndex].width;
+let sizeIndex=0,worldWidth=mapSizes[sizeIndex].width;
 const fields=[
  [uiText('바람골 군도'),uiText('넓은 골짜기로 갈라진 풀빛 부유섬'),'#589fba'],
  [uiText('노을빛 협곡'),uiText('층층이 깎인 붉은 절벽과 협곡 바닥'),'#ba7a7b'],
